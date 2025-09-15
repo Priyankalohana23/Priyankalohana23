@@ -10,30 +10,8 @@
 
 ## 🚀 About Me
 
-```python
-class PriyankaLohana:
-    def __init__(self):
-        self.name = "Priyanka Lohana"
-        self.role = "Computer Science Undergraduate"
-        self.university = "SZABIST, Hyderabad Campus"
-        self.location = "Hyderabad, Pakistan"
-        self.languages = ["English", "Urdu", "Sindhi"]
-        self.current_gpa = 3.89  # Average of all semesters
-        
-    def current_focus(self):
-        return [
-            "Building innovative software solutions",
-            "Exploring networking and Cisco technologies",
-            "Creating beautiful UI/UX designs",
-            "Learning advanced algorithms and data structures"
-        ]
-        
-    def hobbies(self):
-        return ["Designing on Canva", "Pottery", "Making Jewelry", "Teaching"]
-```
 
----
-
+``Motivated and dedicated undergraduate Computer Science student at SZABIST, Hyderabad, with a strong academic background and passion for technology. Skilled in programming, software development, and problem-solving. I love designing creative projects, exploring networking concepts, and have foundational knowledge of Cisco technologies. With strong communication skills and adaptability, I am eager to contribute to innovative IT solutions, enhance my expertise in computer networks, and grow as a professional in the field of computer science.
 ## 🛠️ Tech Stack
 
 ### Programming Languages
